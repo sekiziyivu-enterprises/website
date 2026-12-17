@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="canonical" href="https://www.sekiziyivugroup.com/">
+<title>Sekiziyivu Enterprises</title>
+<meta name="description" content="Sekiziyivu Enterprises Inc. is an AI-first software company. Our platform captures field sales and visits, forecasts where targets will land and tells managers what to fix today. Built for distributors, agent networks and mobile money businesses in East Africa.">
+<meta property="og:title" content="Sekiziyivu Enterprises Inc. | AI-first software for field teams">
+<meta property="og:description" content="Field data, forecasting and AI alerts for distributors, agent networks and mobile money businesses in East Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sekiziyivu Enterprises Inc.","alternateName":"Sekiziyivu","url":"https://www.sekiziyivugroup.com","email":"derrick@sekiziyivugroup.com","telephone":["+256751321614","+13602239600"],"contactPoint":[{"@type":"ContactPoint","telephone":"+256751321614","contactType":"sales","areaServed":"UG","availableLanguage":["English","Luganda"]},{"@type":"ContactPoint","telephone":"+13602239600","contactType":"sales","areaServed":"CA","availableLanguage":"English"}],"foundingDate":"2022","legalName":"Sekiziyivu Enterprises Inc.","description":"AI-first software company, incorporated in British Columbia, Canada, building a field-operations and predictive intelligence platform for distributors, agent networks and mobile money businesses in East Africa.","address":{"@type":"PostalAddress","addressLocality":"Vancouver","addressRegion":"BC","addressCountry":"CA"},"areaServed":["Uganda","Kenya","Tanzania","Rwanda","Canada"],"founder":{"@type":"Person","name":"Derrick Sekiziyivu","jobTitle":"Founder and Director"},"sameAs":["https://www.linkedin.com/company/sekiziyivu-group","https://github.com/sekiziyivu-enterprises"],"knowsAbout":["Field operations software","Sales force automation","Business intelligence","Artificial intelligence","Workflow automation","Mobile money","Digital financial services"]}</script>
+<style>
+/* VOICE work-facing company site, confident and warm
+   IDEA a live manager's screen at the end of a field day: visits, targets and an AI alert
+   PICTURE a large sample dashboard (route map, progress bars, alert) drawn in HTML/SVG
+   COLOUR deep charcoal ground, Firebase-like amber→orange→coral gradient, white ink; light theme warm white
+   TYPE Manrope 800 display + Inter text
+   LAYOUT laptop: title and CTA left, dashboard right taking ~55%; phone: title, dashboard, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#12100e);--bg2:light-dark(#fff1de,#1c1814);--card:light-dark(#ffffff,#221d18);--ink:light-dark(#1b1410,#fbf4ea);--mute:light-dark(#6a5848,#bfae9c);--line:light-dark(#efdcc4,#3a3028);--amber:#ffc400;--orange:#ff9100;--coral:#ff5a1f;--ok:light-dark(#0f8a4b,#4ade80);--grad:linear-gradient(100deg,var(--amber),var(--orange) 45%,var(--coral))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;max-width:22ch}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px;max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn.p{background:var(--grad);color:#1b0f05}
+.btn.p:hover{filter:brightness(1.07)}
+.btn.s{border:1.5px solid var(--line);background:transparent;color:var(--ink)}
+.btn.s:hover{border-color:var(--orange)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.nav{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px Manrope,sans-serif;letter-spacing:-.01em}
+.logo svg{width:34px;height:34px;flex:none}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;color:var(--mute)}
+.links a{text-decoration:none}
+.links a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.hero{position:relative;overflow:hidden;padding-top:clamp(40px,5vw,72px)}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-420px;background:radial-gradient(closest-side,color-mix(in srgb,var(--orange) 30%,transparent),transparent);pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,62px);font-weight:800;max-width:13ch}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.dash{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 30px 60px -30px rgba(255,120,0,.35)}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}
+.dtop b{font:700 16px Manrope,sans-serif}
+.live{display:inline-flex;align-items:center;gap:6px;color:var(--ok);font-size:13px;font-weight:600}
+.live i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.kpi{background:var(--bg2);border-radius:12px;padding:10px 12px}
+.kpi small{display:block;font-size:13px;color:var(--mute)}
+.kpi strong{font:800 clamp(20px,2.2vw,26px) Manrope,sans-serif;font-variant-numeric:tabular-nums}
+.kpi em{font-style:normal;font-size:13px;color:var(--ok);white-space:nowrap}
+.dmid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.fig{position:relative;min-height:230px;background:var(--bg2);border-radius:12px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.bars{display:grid;gap:9px;align-content:start;font-size:13px}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px}
+.bars span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars b{font-variant-numeric:tabular-nums;font-weight:600}
+.bars u{grid-column:1/-1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;text-decoration:none}
+.bars u i{display:block;height:100%;border-radius:99px;background:var(--grad)}
+.alert{margin-top:12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;border:1px solid color-mix(in srgb,var(--orange) 50%,var(--line));background:color-mix(in srgb,var(--orange) 10%,var(--card));border-radius:12px;padding:10px 12px;font-size:14px}
+.alert .ai{font:800 12px Manrope,sans-serif;background:var(--grad);color:#1b0f05;border-radius:8px;padding:4px 7px}
+.alert button{font:600 13px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.proof{border-block:1px solid var(--line);background:var(--bg2);padding-block:28px}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px}
+.pg strong{display:block;font:800 26px Manrope,sans-serif}
+.pg span{font-size:14px;color:var(--mute)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.c p{color:var(--mute);margin-top:8px;font-size:15px}
+.ic{width:44px;height:44px;border-radius:12px;background:var(--grad);display:grid;place-items:center;margin-bottom:14px}
+.ic svg{width:22px;height:22px;stroke:#1b0f05;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dark{background:#12100e;color:#fbf4ea}
+.dark .lead,.dark .c p{color:#bfae9c}
+.dark .c{background:#221d18;border-color:#3a3028}
+.prod{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:36px}
+.prod .c.main{background:linear-gradient(160deg,#2a1d12,#221d18 60%);border-color:#5a3a1a}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:#ffc46b;margin-bottom:10px}
+.prod ul{margin:14px 0 0;padding-left:18px;color:#d9c8b4;font-size:15px}
+.ea{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.feat div{border-left:3px solid var(--orange);padding:4px 0 4px 14px}
+.feat p{color:var(--mute);font-size:15px;margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px;counter-reset:s}
+.steps .c{position:relative;padding-top:56px}
+.steps .c::before{counter-increment:s;content:counter(s);position:absolute;top:18px;left:22px;width:28px;height:28px;border-radius:50%;background:var(--grad);color:#1b0f05;font:800 14px/28px Manrope,sans-serif;text-align:center}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.creds span{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px;background:var(--card)}
+.mono{aspect-ratio:1;max-width:380px;width:100%;margin-inline:auto;border-radius:24px;background:#0b0b0b;display:grid;place-items:center}
+.mono svg{width:78%;height:auto}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font:700 17px Manrope,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--orange);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);margin-top:10px;max-width:70ch}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+.contact{background:var(--grad);color:#1b0f05}
+.contact .lead{color:#3a2410}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+form{background:#fffaf3;color:#1b1410;border-radius:18px;padding:22px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid #e6cfb2;border-radius:10px;background:#fff;color:#1b1410;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn.p{background:#1b1410;color:#fffaf3;justify-self:start}
+.ok{font-size:14px;background:#e8f7ee;color:#0f5132;border-radius:10px;padding:10px 12px}
+.direct{margin-top:22px;font-size:16px;display:grid;gap:4px}
+.direct a{font-weight:700}
+footer{background:#0b0a09;color:#bfae9c;font-size:14px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer h4{color:#fbf4ea;font:700 15px Manrope,sans-serif;margin:0 0 10px}
+footer a{display:block;text-decoration:none;margin-bottom:6px}
+footer a:hover{color:#ffc46b}
+.legal{border-top:1px solid #2a2420;margin-top:28px;padding-top:18px}
+@media(max-width:980px){.links{display:none}.hg,.ea,.about,.faq,.cg{grid-template-columns:minmax(0,1fr)}.svc,.prod{grid-template-columns:repeat(2,minmax(0,1fr))}.prod .c.main{grid-column:1/-1}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{max-width:16ch}}
+@media(max-width:600px){.svc,.prod,.steps,.feat,.fg{grid-template-columns:minmax(0,1fr)}.dmid{grid-template-columns:minmax(0,1fr)}.kpis{gap:6px}.kpi{padding:8px}.alert{grid-template-columns:auto minmax(0,1fr)}.alert button{grid-column:1/-1;justify-self:start}.nav .btn{display:none}}
+.phones{display:grid;gap:10px;margin-top:22px}
+.phones a{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;white-space:nowrap}
+.phones small{font-weight:500;opacity:.8}
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:#25d366;color:#08311a;font:700 15px Inter,sans-serif;text-decoration:none;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+.wa svg{width:24px;height:24px;flex:none}
+.wa:hover{filter:brightness(1.05)}
+@media(max-width:600px){.wa span{display:none}.wa{padding:13px}}
+@media(prefers-reduced-motion:reduce){.live i{animation:none}}
+
+.qz{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:16px;background:rgba(18,16,14,.74);backdrop-filter:blur(2px)}
+body.qopen .wa{display:none}
+.ok a{color:inherit;font-weight:700}
+.qz[hidden],.qb [hidden]{display:none!important}
+.qb{position:relative;width:min(520px,100%);max-height:calc(100svh - 32px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:26px 24px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.qb::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-radius:22px 22px 0 0;background:var(--grad)}
+.qx{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--mute);font:400 26px/1 Inter,sans-serif;cursor:pointer}
+.qx:hover{background:var(--bg2);color:var(--ink)}
+.qstep{font:600 13px Inter,sans-serif;color:var(--mute)}
+.qbar{height:6px;border-radius:9px;background:var(--bg2);margin:8px 40px 18px 0;overflow:hidden}
+.qbar i{display:block;height:100%;width:25%;background:var(--grad);transition:width .25s}
+.qb h3{font-family:Manrope,Inter,sans-serif;font-size:22px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.qb .qs{color:var(--mute);font-size:15px;margin:0 0 16px}
+.qo{display:grid;gap:8px}
+.qo button{display:flex;align-items:center;gap:10px;text-align:left;min-height:48px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.qo button:hover{border-color:var(--orange)}
+.qo button[aria-pressed=true]{border-color:var(--orange);background:color-mix(in srgb,var(--amber) 16%,var(--bg))}
+.qo button::before{content:"";flex:none;width:18px;height:18px;border-radius:6px;border:2px solid var(--line)}
+.qo.one button::before{border-radius:50%}
+.qo button[aria-pressed=true]::before{border-color:var(--coral);background:var(--coral);box-shadow:inset 0 0 0 3px var(--card)}
+.qf{display:grid;gap:10px}
+.qf label{display:grid;gap:5px;font:600 14px Inter,sans-serif}
+.qf input{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;width:100%}
+.qf input:focus{outline:none;border-color:var(--orange)}
+.qnav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.qnav .btn{min-height:46px}
+.qnav .qback{background:transparent;border:0;color:var(--mute);font:600 15px Inter,sans-serif;cursor:pointer;padding:0 6px;min-height:46px}
+.qmsg{font-size:14px;margin:10px 0 0}
+.qmsg.err{color:#c2361a}
+.qwa{background:#25d366;color:#08311a}
+.qo button:focus-visible,.qx:focus-visible,.qback:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+@media(max-width:600px){.qz{place-items:end center;padding:0}.qb{width:100%;border-radius:22px 22px 0 0;padding:24px 16px calc(18px + env(safe-area-inset-bottom,0px))}.qb::before{border-radius:22px 22px 0 0}}
+</style>
+</head>
+<body>
+
+<header><nav class="nav" aria-label="Main">
+<a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0b0b0b"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="#d9ad4f" stroke-width="1.4"/><text x="20" y="25" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="14" fill="#e8c46c">28</text></svg>Sekiziyivu</a>
+<div class="links"><a href="#products">Products</a><a href="#services">Platform</a><a href="#how">Our AI</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+<a class="btn p" href="#contact" data-quiz>Book a demo</a>
+</nav></header>
+
+<main id="top">
+<section class="band hero"><div class="in hg">
+<div>
+<h1>AI that tells field managers <span>what to fix today</span></h1>
+<p class="lead">Sekiziyivu is an AI-first software company. Our platform captures every visit and sale in the field, forecasts where each target will land, and alerts managers to what needs fixing today, not at month-end. Built for how East Africa works.</p>
+<div class="cta"><a class="btn p" href="#contact" data-quiz>Book a free 30-minute demo</a><a class="btn s" href="#products">See our products</a></div>
+<p class="note">Sekiziyivu Enterprises Inc. · Vancouver, Canada and Kampala, Uganda</p>
+</div>
+<div class="dash" aria-label="Sample manager dashboard with demo data">
+<div class="dtop"><b>Today's field activity</b><span class="live"><i></i>Live · demo data</span></div>
+<div class="kpis">
+<div class="kpi"><small>Outlet visits</small><strong>412</strong> <em>82% of plan</em></div>
+<div class="kpi"><small>Sales logged</small><strong>3,940</strong> <em>+6% vs Tue</em></div>
+<div class="kpi"><small>Issues fixed</small><strong>57</strong> <em>of 64 open</em></div>
+</div>
+<div class="dmid">
+<div class="fig" id="map" role="img" aria-label="Map of today's check-ins by GPS"></div>
+<div class="bars" id="bars"></div>
+</div>
+<div class="alert"><span class="ai">AI</span><span>3 outlets in the eastern route have made no sales for 14 days. Schedule visits for tomorrow?</span><button type="button" id="plan">Add to plan</button></div>
+</div>
+</div></section>
+
+<section class="proof band"><div class="in pg">
+<div><strong>10+ years</strong><span>running field and agent networks in East African digital finance</span></div>
+<div><strong>GPS-verified</strong><span>every visit and sale captured where it happens</span></div>
+<div><strong>Offline-first</strong><span>apps keep working on weak networks and sync later</span></div>
+<div><strong>Canada + Uganda</strong><span>Canadian company, team on the ground in Kampala</span></div>
+</div></section>
+
+<section class="band" id="services"><div class="in">
+<h2>One platform, six parts</h2>
+<p class="lead">Customers subscribe per user and switch on the parts they need. Every part feeds the same data into our forecasting and alert models.</p>
+<div class="svc">
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Field operations</h3><p>Visit plans, GPS check-ins, sales capture, targets, handovers and approvals for field staff and their managers.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Predictive intelligence</h3><p>One screen per manager, from branch to head office, with month-end forecasts that warn before targets slip.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div><h3>AI alerts and reports</h3><p>Models spot inactive outlets, falling sales and unusual activity, then write the alert, the summary and the next step.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Offline-first Android app</h3><p>The field app runs on low-cost phones and weak networks, and syncs when staff are back online.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Mobile money connectors</h3><p>Bring in mobile money, USSD, SMS and WhatsApp records, with clean data for reconciliation.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Security and audit</h3><p>Role-based access, a full audit history and clear data ownership for every customer.</p></div>
+</div>
+</div></section>
+
+<section class="band dark" id="products"><div class="in">
+<h2>Our products</h2>
+<p class="lead">Three subscription products on one platform and one shared data model.</p>
+<div class="prod">
+<div class="c main"><span class="tag">Field Operations Platform</span><h3>Run every route, outlet and target from one place</h3><p>For distributors, franchise partners and agent networks with staff on the road every day.</p><ul><li>Daily visit plans with GPS check-in and photos</li><li>Sales, stock and issue capture on any Android phone</li><li>Live targets by person, team, branch and company</li><li>Handovers when staff change, with history kept</li><li>Inactive-outlet alerts and follow-up tracking</li></ul><p style="margin-top:14px"><b>Live in production</b> with a mobile money franchise field team in Kampala.</p></div>
+<div class="c"><span class="tag">Mulaavu</span><h3>Predictive intelligence engine</h3><p>Turns your sales and operations data into forecasts and early warnings, so you act before the month closes.</p><ul><li>Month-end forecasts from daily data</li><li>Early warnings on slipping targets</li><li>Reports from Excel, apps and mobile money records</li></ul></div>
+<div class="c"><span class="tag">Tazzuba Learn</span><h3>Short lessons for busy teams</h3><p>Bite-sized training on leadership, sales and digital skills that staff complete on their phones.</p><ul><li>Five-minute lessons and quizzes</li><li>Progress tracked per staff member</li><li>Content from the TAZZUBA library</li></ul></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in ea">
+<div><h2>Built for how East Africa works</h2><p class="lead">Most software is designed for fast internet, laptops and card payments. Ours starts from the field.</p><div class="cta"><a class="btn s" href="#contact">Talk to us about your team</a></div></div>
+<div class="feat">
+<div><h3>Works offline</h3><p>Staff keep recording in areas with no signal. Everything syncs when they're back online.</p></div>
+<div><h3>Light on data</h3><p>Small, fast screens that don't eat airtime bundles.</p></div>
+<div><h3>Any Android phone</h3><p>Tested on the low-cost handsets your team already carries.</p></div>
+<div><h3>Mobile money ready</h3><p>Built around mobile money, USSD and SMS, not only cards and banks.</p></div>
+<div><h3>Proof of presence</h3><p>GPS location and time on every visit, so reports match reality.</p></div>
+<div><h3>Your data stays yours</h3><p>Role-based access, audit history and clear data ownership in every contract.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="how" style="background:var(--bg2)"><div class="in">
+<h2>How our AI works</h2>
+<p class="lead">AI is the core of the product, not an add-on. Each customer's field data trains forecasts for their own routes, outlets and targets.</p>
+<div class="steps">
+<div class="c"><h3>Capture</h3><p>The field app records each visit, sale and issue with GPS location and time, even offline.</p></div>
+<div class="c"><h3>Forecast</h3><p>Mulaavu projects month-end results per person, branch and product from daily data.</p></div>
+<div class="c"><h3>Alert</h3><p>Models flag the outlets, staff and targets at risk and write a plain-language next step.</p></div>
+<div class="c"><h3>Learn</h3><p>What managers do and what happens next feeds back in, so forecasts sharpen every month.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="about"><div class="in about">
+<div>
+<h2>Built by someone who has run the field</h2>
+<p class="lead">Sekiziyivu Enterprises was founded by Derrick Sekiziyivu, who has spent more than ten years in East African digital financial services, leading field operations of about 800 staff and agents across hundreds of outlets. Every product we make solves a problem he has managed by hand.</p>
+<p class="lead">He has written 38+ books on leadership and human operations, published as TAZZUBA, and is studying for an MSc in Financial Engineering at WorldQuant University and a BSc in Computer Science at the University of the People.</p>
+<div class="creds"><span>Certified Digital Finance Practitioner, Fletcher School, Tufts</span><span>PMP</span><span>Google Cloud Digital Leader</span><span>AWS AI &amp; ML Scholar</span><span>Chartered Marketer (Canada)</span></div>
+</div>
+<div class="mono" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d98d"/><stop offset=".55" stop-color="#c79a3e"/><stop offset="1" stop-color="#a87c2c"/></linearGradient></defs><circle cx="100" cy="92" r="70" fill="none" stroke="url(#gd)" stroke-width="3"/><circle cx="100" cy="92" r="60" fill="none" stroke="url(#gd)" stroke-width="1"/><circle cx="100" cy="92" r="48" fill="none" stroke="url(#gd)" stroke-width="1"/><g id="tk"></g><text x="100" y="104" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="40" fill="url(#gd)">28</text><text x="100" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="7" letter-spacing="2" fill="#d9ad4f">EST. 2022</text><text x="100" y="186" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="5" fill="url(#gd)">SEKIZIYIVU</text></svg></div>
+</div></section>
+
+<section class="band" id="company" style="background:var(--bg2)"><div class="in ea">
+<div><h2>Company facts</h2><p class="lead">For partners, investors and programme reviewers.</p></div>
+<div class="feat">
+<div><h3>Legal name</h3><p>Sekiziyivu Enterprises Inc. (formerly Therrid Consultancy Inc.)</p></div>
+<div><h3>Incorporated</h3><p>British Columbia, Canada, February 2022. BC company number BC1349138.</p></div>
+<div><h3>Headquarters</h3><p>Vancouver, British Columbia, with a product and field team in Kampala, Uganda.</p></div>
+<div><h3>What we sell</h3><p>Subscription software: a field-operations platform with AI forecasting and alerts.</p></div>
+<div><h3>Founder</h3><p>Derrick Sekiziyivu, Founder and Director.</p></div>
+<div><h3>Contact</h3><p>derrick@sekiziyivugroup.com</p></div>
+</div>
+</div></section>
+
+<section class="band" id="faq" style="background:var(--bg2)"><div class="in faq">
+<div><h2>Questions we hear often</h2><p class="lead">Anything else, ask us on the demo call.</p></div>
+<div>
+<details open><summary>How much does it cost?</summary><p>Our products are subscriptions priced per user per month, plus a one-time setup fee for onboarding and connecting your data. We share a quote after the free demo call.</p></details>
+<details><summary>How long until we can use it?</summary><p>Most teams are set up within a few weeks: we load your outlets and targets, connect your data and train your managers and field staff.</p></details>
+<details><summary>Who owns the data?</summary><p>You own your business data. Our contracts set out access, backups and what happens to your data if you leave. The software is licensed to you as a subscription.</p></details>
+<details><summary>Where do you work?</summary><p>We serve businesses across East Africa from Kampala, and clients in Canada and elsewhere remotely. Our company is incorporated in British Columbia, Canada.</p></details>
+<details><summary>Will it work on our staff's phones?</summary><p>Yes. We build for low-cost Android phones and weak networks first, and test on the devices your team uses before launch.</p></details>
+</div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in cg">
+<div>
+<h2>See it working on your own numbers</h2>
+<p class="lead">Book a free 30-minute demo. Tell us about your team and we'll show you what the first version could look like.</p>
+<div class="phones">
+<a href="https://wa.me/256751321614?text=Hello%2C%20I%27d%20like%20a%20demo%20of%20your%20software.">WhatsApp Uganda: +256 751 321 614</a>
+<a href="tel:+13602239600">Call Canada: +1 360 223 9600</a>
+<a href="mailto:derrick@sekiziyivugroup.com">derrick@sekiziyivugroup.com</a>
+</div>
+</div>
+<form id="f" novalidate>
+<label for="n">Your name<input id="n" name="name" autocomplete="name" required></label>
+<label for="e">Work email<input id="e" name="email" type="email" autocomplete="email" required></label>
+<label for="co">Company and team size<input id="co" name="company" placeholder="e.g. distributor, 40 field staff"></label>
+<label for="m">What would you like to fix?<textarea id="m" name="message" required></textarea></label>
+<button class="btn p" type="submit">Request my demo</button>
+<p class="ok" id="ok" hidden></p>
+</form>
+</div></section>
+</main>
+
+<a class="wa" href="https://wa.me/256751321614?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20your%20software." aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z"/><path fill="#25d366" d="M16 5.2a10.8 10.8 0 0 0-9.2 16.5l.3.4-1 3.8 3.9-1 .4.2A10.8 10.8 0 1 0 16 5.2z"/><path fill="#fff" d="M12.2 9.6c-.3-.6-.5-.6-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6l-.6-.4-2.4-1.2c-.3-.1-.6-.2-.8.2l-1.1 1.4c-.2.2-.4.3-.8.1a8.9 8.9 0 0 1-4.4-3.9c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1.1-2.7z"/></svg><span>WhatsApp us</span></a>
+
+<footer class="band"><div class="in">
+<div class="fg">
+<div><a class="logo" href="#top" style="color:#fbf4ea">Sekiziyivu Enterprises Inc.</a><p style="margin-top:8px;max-width:44ch">Your Digital Business and AI Solutions Partner. AI-first software for field teams in East Africa and beyond.</p></div>
+<div><h4>Company</h4><a href="#products">Products</a><a href="#services">Platform</a><a href="#how">Our AI</a><a href="#about">About</a><a href="#company">Company facts</a><a href="#contact">Contact</a></div>
+<div><h4>Follow</h4><a href="https://www.linkedin.com/company/sekiziyivu-group">LinkedIn</a><a href="https://github.com/sekiziyivu-enterprises">GitHub</a><a href="mailto:derrick@sekiziyivugroup.com">derrick@sekiziyivugroup.com</a><a href="https://wa.me/256751321614">Uganda +256 751 321 614</a><a href="tel:+13602239600">Canada +1 360 223 9600</a></div>
+</div>
+<p class="legal">© <span id="yr">2026</span> Sekiziyivu Enterprises Inc. (formerly Therrid Consultancy Inc.), incorporated in British Columbia, Canada. Dashboard figures on this page are sample data.</p>
+</div></footer>
+
+
+<div class="qz" id="qz" hidden role="dialog" aria-modal="true" aria-labelledby="qt">
+<div class="qb">
+<button class="qx" type="button" id="qx" aria-label="Close">&times;</button>
+<div class="qstep" id="qn">Step 1 of 4</div>
+<div class="qbar"><i id="qp"></i></div>
+<div id="qbody"></div>
+<p class="qmsg" id="qm" role="status"></p>
+<div class="qnav" id="qnav"><button class="btn p" type="button" id="qnext">Next</button><button class="qback" type="button" id="qbk" hidden>Back</button></div>
+</div>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s);
+$('#yr').textContent=new Date().getFullYear();
+const teams=[['Central route',94],['Northern route',88],['Eastern route',61],['Western route',79],['Lakeside route',85]];
+$('#bars').innerHTML=teams.map(([t,v])=>`<div><span>${t}</span><b>${v}%</b><u><i style="width:${v}%"></i></u></div>`).join('');
+let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+const pts=Array.from({length:46},()=>({x:r(),y:r(),late:r()<.12}));
+const tk=$('#tk');let t='';for(let i=0;i<40;i++){const a=i/40*Math.PI*2,l=i%10?4:8;t+=`<line x1="${100+Math.cos(a)*52}" y1="${92+Math.sin(a)*52}" x2="${100+Math.cos(a)*(52+l)}" y2="${92+Math.sin(a)*(52+l)}" stroke="#d9ad4f" stroke-width="${i%10?1:2}"/>`}tk.innerHTML=t;
+const m=$('#map');
+const draw=()=>{const W=m.clientWidth,H=m.clientHeight,p=16;
+const P=pts.map(o=>[p+o.x*(W-2*p),p+o.y*(H-2*p),o.late]);
+const route=P.filter(q=>q[1]>H*.3&&q[1]<H*.72).sort((a,b)=>a[0]-b[0]).filter((q,i)=>i%2==0).map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
+let g='';for(let x=0;x<W;x+=28)g+=`<line x1="${x}" y1="0" x2="${x}" y2="${H}"/>`;for(let y=0;y<H;y+=28)g+=`<line x1="0" y1="${y}" x2="${W}" y2="${y}"/>`;
+m.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#ffc400"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient></defs><g stroke="var(--line)" stroke-width="1">${g}</g><path d="M0 ${H*.7} C ${W*.3} ${H*.55}, ${W*.6} ${H*.9}, ${W} ${H*.62}" stroke="var(--line)" stroke-width="10" fill="none" stroke-linecap="round"/><path d="${route}" stroke="url(#rg)" stroke-width="3" fill="none" stroke-linejoin="round"/>${P.map(([x,y,l])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${l?6:4.5}" fill="${l?'#ff5a1f':'#ffc400'}" stroke="var(--card)" stroke-width="2"/>`).join('')}<text x="12" y="${H-12}" font-size="13" fill="var(--ink)" paint-order="stroke" stroke="var(--bg2)" stroke-width="5" font-family="Inter,sans-serif">46 check-ins · 5 need follow-up</text></svg>`};
+const ro=new ResizeObserver(draw);ro.observe(m);
+$('#plan').addEventListener('click',e=>{e.target.textContent='Added for tomorrow ✓';e.target.disabled=true});
+$('#f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,ok=$('#ok'),btn=f.querySelector('button[type=submit]');
+const bad=t=>{ok.hidden=false;ok.style.background='#fdecea';ok.style.color='#7a1d12';ok.innerHTML=t};
+if(!f.n.value.trim()||!/^\S+@\S+\.\S+$/.test(f.e.value.trim())||!f.m.value.trim())return bad('Please add your name, a valid email and a short message.');
+const d={name:f.n.value.trim(),email:f.e.value.trim(),company:f.co.value.trim(),message:f.m.value.trim()};
+btn.disabled=true;const lbl=btn.textContent;btn.textContent='Sending…';let sent=false;
+try{const r=await fetch('https://formsubmit.co/ajax/derrick@sekiziyivugroup.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New website lead: '+(d.company||d.name),_template:'table',_captcha:'false',source:'bottom-form',...d})});const j=await r.json().catch(()=>({}));sent=r.ok&&String(j.success)!=='false'}catch(_){}
+btn.disabled=false;btn.textContent=lbl;
+const wa='https://wa.me/256751321614?text='+encodeURIComponent(`Hello Sekiziyivu Enterprises,\n\nName: ${d.name}\nEmail: ${d.email}\nCompany: ${d.company||'-'}\n\n${d.message}`);
+if(sent){f.reset();ok.hidden=false;ok.style.background='';ok.style.color='';ok.textContent=`Thank you, ${d.name.split(' ')[0]}. We have your request and will reply within one business day.`}
+else bad(`Sorry, that did not go through. <a href="${wa}">Send it on WhatsApp</a> or email <a href="mailto:derrick@sekiziyivugroup.com">derrick@sekiziyivugroup.com</a>.`)});
+const Q=[
+ {k:'need',t:'What can we help you with?',s:'Pick all that apply.',multi:true,o:['Field app for my team (sales, KYC, agents)','Forecasts and dashboards for my numbers','AI alerts and automated reports','Mobile money data connectors','Training for my team (Tazzuba Learn)']},
+ {k:'org',t:'What kind of organisation are you?',s:'This helps us show you the right example.',o:['Bank, SACCO or microfinance','Telecom, mobile money or agent network','Distributor or business with a sales team','NGO, school or government','Other']},
+ {k:'when',t:'When would you like to start?',s:'No pressure. It helps us plan.',o:['This month','In 1 to 3 months','In 3 to 6 months','Just exploring for now']},
+ {k:'contact',t:'Where should we send your demo details?',s:'We reply within one business day.'}
+];
+const A={need:[],org:'',when:'',name:'',company:'',phone:'',email:''};
+const qz=$('#qz'),qb=$('#qbody'),qm=$('#qm'),qn=$('#qnext'),qk=$('#qbk');let st=0,shown=false,lastFocus=null;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const seen=()=>{try{return localStorage.getItem('sei_q')}catch(e){return null}};
+const mark=v=>{try{localStorage.setItem('sei_q',v)}catch(e){}};
+function render(){const q=Q[st];$('#qn').textContent=`Step ${st+1} of ${Q.length}`;$('#qp').style.width=((st+1)/Q.length*100)+'%';qm.textContent='';qm.className='qmsg';
+ qk.hidden=st===0;qn.textContent=st===Q.length-1?'Send my request':'Next';qn.className='btn p';qn.hidden=false;
+ if(q.o){qb.innerHTML=`<h3 id="qt">${q.t}</h3><p class="qs">${q.s}</p><div class="qo${q.multi?'':' one'}" role="group" aria-label="${q.t}">${q.o.map((o,i)=>`<button type="button" data-i="${i}" aria-pressed="${q.multi?A[q.k].includes(o):A[q.k]===o}">${esc(o)}</button>`).join('')}</div>`;
+  qb.querySelectorAll('.qo button').forEach(b=>b.addEventListener('click',()=>{const o=q.o[b.dataset.i];
+   if(q.multi){const a=A[q.k];a.includes(o)?a.splice(a.indexOf(o),1):a.push(o);b.setAttribute('aria-pressed',a.includes(o))}
+   else{A[q.k]=o;qb.querySelectorAll('.qo button').forEach(x=>x.setAttribute('aria-pressed',x===b));setTimeout(next,180)}}))}
+ else{qb.innerHTML=`<h3 id="qt">${q.t}</h3><p class="qs">${q.s}</p><div class="qf">
+<label>Your name<input id="qa1" autocomplete="name" value="${esc(A.name)}"></label>
+<label>Organisation<input id="qa2" autocomplete="organization" value="${esc(A.company)}"></label>
+<label>WhatsApp or phone<input id="qa3" type="tel" autocomplete="tel" placeholder="+256 ..." value="${esc(A.phone)}"></label>
+<label>Email<input id="qa4" type="email" autocomplete="email" value="${esc(A.email)}"></label></div>`;setTimeout(()=>$('#qa1').focus(),50)}}
+function save(){if(st===Q.length-1){A.name=$('#qa1').value.trim();A.company=$('#qa2').value.trim();A.phone=$('#qa3').value.trim();A.email=$('#qa4').value.trim()}}
+function err(t){qm.className='qmsg err';qm.textContent=t}
+function summary(){return `Hello Sekiziyivu Enterprises,\n\nName: ${A.name}\nOrganisation: ${A.company||'-'}\nPhone: ${A.phone||'-'}\nEmail: ${A.email||'-'}\nNeeds: ${A.need.join('; ')}\nOrganisation type: ${A.org}\nStart: ${A.when}`}
+async function next(){const q=Q[st];
+ if(q.multi&&!A[q.k].length)return err('Please pick at least one option.');
+ if(q.o&&!q.multi&&!A[q.k])return err('Please pick one option.');
+ if(!q.o){save();if(!A.name)return err('Please add your name.');if(!A.phone&&!/^\S+@\S+\.\S+$/.test(A.email))return err('Please add a phone number or a valid email so we can reach you.');return send()}
+ st++;render()}
+async function send(){qn.disabled=true;qn.textContent='Sending…';
+ let ok=false;try{const r=await fetch('https://formsubmit.co/ajax/derrick@sekiziyivugroup.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New website lead: '+(A.company||A.name),_template:'table',_captcha:'false',source:'popup-wizard',name:A.name,organisation:A.company,phone:A.phone,email:A.email,needs:A.need.join('; '),organisation_type:A.org,start:A.when})});const j=await r.json().catch(()=>({}));ok=r.ok&&String(j.success)!=='false'}catch(e){}
+ qn.disabled=false;mark('done');
+ const wa='https://wa.me/256751321614?text='+encodeURIComponent(summary());
+ $('#qn').textContent='Done';$('#qp').style.width='100%';qk.hidden=true;qn.hidden=true;qm.textContent='';
+ qb.innerHTML=`<h3 id="qt">${ok?'Thank you, '+esc(A.name.split(' ')[0])+'.':'Almost there.'}</h3><p class="qs">${ok?'We have your answers and will contact you within one business day with ideas for your organisation.':'We could not send your answers automatically. Please send them to us on WhatsApp with one tap.'}</p><div class="qnav"><a class="btn qwa" href="${wa}">${ok?'Chat now on WhatsApp':'Send on WhatsApp'}</a><button class="qback" type="button" id="qdone">Close</button></div>`;
+ $('#qdone').addEventListener('click',qClose)}
+function qOpen(){if(shown||!qz.hidden)return;shown=true;lastFocus=document.activeElement;qz.hidden=false;document.body.classList.add('qopen');render();setTimeout(()=>{const b=qb.querySelector('button,input');b&&b.focus()},60)}
+function qClose(){qz.hidden=true;document.body.classList.remove('qopen');if(seen()!=='done')mark('closed');lastFocus&&lastFocus.focus&&lastFocus.focus()}
+qn.addEventListener('click',next);qk.addEventListener('click',()=>{save();st=Math.max(0,st-1);render()});
+$('#qx').addEventListener('click',qClose);qz.addEventListener('click',e=>{if(e.target===qz)qClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!qz.hidden)qClose()});
+document.querySelectorAll('[data-quiz]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();shown=false;st=0;qOpen()}));
+if(!seen()){setTimeout(qOpen,20000);
+ addEventListener('scroll',()=>{if(scrollY>document.body.scrollHeight*.45)qOpen()},{passive:true});
+ document.addEventListener('mouseout',e=>{if(!e.relatedTarget&&e.clientY<8&&performance.now()>6000)qOpen()})}
+
+}
+</script>
+</body>
+</html>
