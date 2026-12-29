@@ -1,0 +1,13 @@
+# The Sekiziyivu Foundation
+
+> A Ugandan foundation helping people gain practical digital skills and turn them into work, income and independence, with priority for those most at risk of being left behind. Tagline: From Digital Learning to Economic Opportunity. Registered with URSB, number 80034937979773 (23 September 2025). Founder and Institutional Patron: Derrick Sekiziyivu.
+
+## Pages
+- [Home](https://sekiziyivufoundation.org/): overview
+- [About](https://sekiziyivufoundation.org/about): mission, vision, values and founder
+- [What we do](https://sekiziyivufoundation.org/what-we-do): digital learning, pathways to work, inclusion and community (first programmes in design)
+- [Our approach](https://sekiziyivufoundation.org/approach): how programmes are designed, run and measured
+- [Governance](https://sekiziyivufoundation.org/governance): registration, leadership, funding and accountability
+- [Get involved](https://sekiziyivufoundation.org/get-involved): partner, mentor or volunteer
+- [Support us](https://sekiziyivufoundation.org/support): founder-funded at launch; institutional support by conversation
+- [Contact](https://sekiziyivufoundation.org/contact): info@sekiziyivufoundation.org
